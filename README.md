@@ -17,8 +17,6 @@
 ## [ STATUS ]:  _ACTIVE_PROCESSES_
 
 * **Backend Intern** @ Bookme
-* **Built Quirk** — RAG pipeline in Go
-* Exploring scalable systems and performance-driven design
 
 ## [ FETCH ]:  _TECH_STACK_
 
