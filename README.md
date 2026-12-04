@@ -1,4 +1,4 @@
-<div align="center>
+<div align="center">
   <img width="450" height="331" alt="Coding Jim Carrey GIF by PERFECTL00P" src="https://github.com/user-attachments/assets/4b2324e8-2cd0-478a-811f-d90cfaa0ea3f" />
   <br>
 </div>
