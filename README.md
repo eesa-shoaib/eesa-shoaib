@@ -1,13 +1,11 @@
-<div align="center">
-  <img width="1300" height="170" alt="woah" src="https://github.com/user-attachments/assets/94cc7ba5-61b3-434b-b242-e30330dd98f7" />
+<div align="center>
+  <img width="450" height="331" alt="Coding Jim Carrey GIF by PERFECTL00P" src="https://github.com/user-attachments/assets/4b2324e8-2cd0-478a-811f-d90cfaa0ea3f" />
   <br>
 </div>
 
-<br>
-
 ## [ EXEC ]:  _WHOAMI_
 
-**CS Engineer** CS undergrad @ FAST NUCES, Lahore
+**CS Engineer** undergrad @ FAST NUCES, Lahore
 
 > _Too much of a skill issue for systems and game dev, so I accidentally became an app dev (web, mobile, desktop) and AI engineer._
 
